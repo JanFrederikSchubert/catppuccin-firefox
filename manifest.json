@@ -1,0 +1,50 @@
+{
+    "manifest_version": 2,
+    "version": "1.0.0",
+    "name": "Catppuccin Mocha Maroon",
+    "theme": {
+        "colors": {
+            "bookmark_text": "#cdd6f4",
+            "button_background_active": "#45475a",
+            "button_background_hover": "#313244",
+            "icons": "#cdd6f4",
+            "icons_attention": "#eba0ac",
+            "frame": "#11111b",
+            "frame_inactive": "#11111b",
+            "ntp_background": "#1e1e2e",
+            "ntp_card_background": "#313244",
+            "ntp_text": "#cdd6f4",
+            "popup": "#1e1e2e",
+            "popup_border": "#313244",
+            "popup_highlight": "#eba0ac",
+            "popup_highlight_text": "#1e1e2e",
+            "popup_text": "#cdd6f4",
+            "sidebar": "#181825",
+            "sidebar_border": "transparent",
+            "sidebar_highlight": "#eba0ac",
+            "sidebar_highlight_text": "#1e1e2e",
+            "sidebar_text": "#cdd6f4",
+            "tab_background_text": "#cdd6f4",
+            "tab_line": "transparent",
+            "tab_loading": "#eba0ac",
+            "tab_selected": "#1e1e2e",
+            "tab_text": "#cdd6f4",
+            "toolbar": "#1e1e2e",
+            "toolbar_bottom_separator": "#1e1e2e",
+            "toolbar_field": "#313244",
+            "toolbar_field_border": "transparent",
+            "toolbar_field_border_focus": "#eba0ac",
+            "toolbar_field_focus": "#313244",
+            "toolbar_field_highlight": "#9399b240",
+            "toolbar_field_highlight_text": "#cdd6f4",
+            "toolbar_field_text": "#cdd6f4",
+            "toolbar_field_text_focus": "#cdd6f4",
+            "toolbar_text": "#cdd6f4",
+            "toolbar_top_separator": "transparent",
+            "toolbar_vertical_separator": "#6c6f85"
+        },
+        "properties": {
+            "content_color_scheme": "dark"
+        }
+    }
+}
